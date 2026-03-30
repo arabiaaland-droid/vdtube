@@ -1,0 +1,5 @@
+{
+  "name": "VidStream",
+  "description": "A full-stack video sharing platform similar to YouTube, featuring video uploads, comments, likes, and user profiles.",
+  "requestFramePermissions": []
+}
